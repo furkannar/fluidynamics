@@ -140,7 +140,7 @@ on the grid and writes:
 Fields that still contain unspecified functions (for example a generic $T$) are skipped and
 listed in the returned value.
 
-`python main.py` writes the compressible system, the discrete incompressible system and the
+`python run.py` writes the compressible system, the discrete incompressible system and the
 Taylor-Green fields to `outputs/`.
 
 ## Project layout
@@ -152,7 +152,7 @@ navier_stokes/
     curvilinear.py  NavierStokesCurvilinear: sympy.vector cartesian/cylindrical/spherical
     export.py       equations to LaTeX/text, fields to .npz/.csv/PNG
 tests/              unittest suite
-main.py             example outputs
+run.py              example outputs
 ```
 
 ## Tests
